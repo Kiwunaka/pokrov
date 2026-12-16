@@ -1,22 +1,17 @@
 # POKROV release index
 
-Public release-only repository for POKROV Android and Windows downloads. Client
-source development remains in the [POKROV-app repository](https://github.com/Kiwunaka/POKROV-app).
-
 ## Current public downloads
 
-[POKROV 1.4.5+4086](https://github.com/Kiwunaka/pokrov/releases/tag/v1.4.5)
-is published with direct Android APKs and an unsigned Windows beta. Microsoft
-Defender SmartScreen may show an unknown-publisher warning for Windows.
-[Download metadata](releases/1.4.5/downloads.json) is an exact copy of the published
-`release-index.json` and describes the published files;
-the binaries are stored only in GitHub Releases. The
-[1.4.4](https://github.com/Kiwunaka/pokrov/releases/tag/v1.4.4) assets remain
-available for rollback. The [latest public release](https://github.com/Kiwunaka/pokrov/releases/latest)
-is the discovery link for subsequent releases; drafts are not public downloads.
+[Download POKROV for Android or Windows](https://github.com/Kiwunaka/pokrov/releases/latest).
+Open **Assets** and choose the file for your device.
 
-The candidate policy and history below describe earlier work and do not apply
-to this owner-approved publication.
+- **Android** — choose the universal APK if you are unsure which processor your device uses.
+- **Windows x64** — download the Windows setup executable.
+- **Ubuntu 24.04 x86-64** — the [Linux beta](https://github.com/Kiwunaka/pokrov/releases/tag/v2.3.1-linux) includes separate desktop and command-line packages, signatures and checksums.
+
+The [release history](https://github.com/Kiwunaka/pokrov/releases) lists earlier versions.
+Client development takes place in [POKROV-app](https://github.com/Kiwunaka/POKROV-app).
+The candidate policies below describe earlier releases.
 
 ## Trust boundary
 
